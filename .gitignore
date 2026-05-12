@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+*.log
+
+#environment variables
+.env
+.env.local
+.env.*
+!.env.example
+*.http
+# Logs
+logs/
+*.log
